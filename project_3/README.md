@@ -136,3 +136,7 @@ Locust sends prediction requests from the laptop through the SSH tunnel to the K
 - [NBAM07 command log](evidence/commands_NBAM07.txt) and [NBAM19 command log](evidence/commands_NBAM19.txt)
 - [Notebook environment](notebooks/README.md) and [Locust instructions](locust/README.md)
 - [Automated tests](tests), [Kubernetes manifests](k8s), and [environment template](.env.example)
+
+## Video
+[![Ver el video](https://img.youtube.com/vi/8ALSmP_v0U8/maxresdefault.jpg)](https://youtu.be/8ALSmP_v0U8)
+
